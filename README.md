@@ -104,4 +104,4 @@ node --test test/client.test.mjs
 
 ## License
 
-MIT
+MITNC-1.0
