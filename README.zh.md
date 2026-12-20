@@ -104,4 +104,4 @@ node --test test/client.test.mjs
 
 ## 许可
 
-MIT
+MITNC-1.0
