@@ -11,7 +11,7 @@
     "sidebar",
     "eva"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/WhatCannotBeSaid/dsh-session-eva-status.git"
@@ -29,6 +29,7 @@
     "./package.json": "./package.json"
   },
   "files": [
+    "LICENSE",
     "lib",
     "cordis.patch.yml",
     "README.md"
